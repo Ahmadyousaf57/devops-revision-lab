@@ -1,0 +1,22 @@
+# Secrets
+.env
+*.pem
+*.key
+*.tfvars
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Evidence (raw, uncropped)
+evidence/raw/
+
+# OS / editor
+.DS_Store
+.vscode/
